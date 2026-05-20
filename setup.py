@@ -6,8 +6,10 @@ with open("README.md", "r", encoding="utf-8") as fh:
 setup(
     name="brainboost_rclone_oauth_package",
     version="0.1.0",
-    author="Pablo Tomas Borda",
-    author_email="pablotomasborda@gmail.com",
+    author="Subjective Technologies",
+    author_email="pablo.borda@subjectivetechnologies.com",
+    maintainer="Pablo Tomas Borda",
+    maintainer_email="pablo.borda@subjectivetechnologies.com",
     description="OAuth helper flows for rclone-backed BrainBoost datasources.",
     long_description=long_description,
     long_description_content_type="text/markdown",
